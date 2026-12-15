@@ -2,6 +2,7 @@
 /rexi-mockit
 *.test
 coverage.out
+*.log
 
 # Local tooling
 .gocache/
