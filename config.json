@@ -1,0 +1,31 @@
+{
+  "listen": ":8080",
+  "default_status": 200,
+  "log_requests": true,
+  "rules": [
+    {
+      "name": "header-x-headers-example-miow",
+      "match": {
+        "headers": {
+          "X_headers_example": "miow"
+        }
+      },
+      "response": {
+        "status": 403,
+        "body": "sum custom log as a response text"
+      },
+      "log": "sum custom log as a response text"
+    },
+    {
+      "name": "route-api-v1-test",
+      "match": {
+        "path": "/api/v1/test"
+      },
+      "response": {
+        "status": 500,
+        "body": "Miow"
+      },
+      "log": "Miow"
+    }
+  ]
+}

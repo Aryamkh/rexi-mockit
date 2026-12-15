@@ -1,0 +1,9 @@
+# Build context exclusions
+.git
+.github
+*.md
+docker-compose.yml
+scripts
+*.log
+coverage.out
+.DS_Store

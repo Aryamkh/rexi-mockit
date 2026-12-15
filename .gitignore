@@ -1,0 +1,8 @@
+# Build output
+/rexi-mockit
+*.test
+coverage.out
+
+# Local tooling
+.gocache/
+.DS_Store
